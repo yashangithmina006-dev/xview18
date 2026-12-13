@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XView18</title>
+
+<style>
+body {
+  background: #111;
+  color: white;
+  font-family: Arial;
+  margin: 0;
+  text-align: center;
+}
+header {
+  background: #222;
+  padding: 20px;
+  font-size: 28px;
+  color: #ff3333;
+  font-weight: bold;
+}
+.container {
+  padding: 25px;
+}
+button {
+  background: #e50914;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  font-size: 17px;
+}
+video {
+  width: 100%;
+  max-width: 500px;
+  margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>XVIEW18</header>
+
+<div class="container" id="age">
+<h2>18+ AGE VERIFICATION</h2>
+<p>You must be 18 or older to enter.</p>
+<button onclick="enter()">I AM 18+</button>
+</div>
+
+<div class="container" id="home" style="display:none">
+<h2>Welcome to XView18</h2>
+<p>Video Gallery</p>
+<p>Videos will appear here.</p>
+</div>
+
+<script>
+function enter() {
+ document.getElementById("age").style.display="none";
+ document.getElementById("home").style.display="block";
+}
+</script>
+
+</body>
+</html>
